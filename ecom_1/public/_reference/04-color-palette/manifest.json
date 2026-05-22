@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "ref-color-01.jpg",
+    "subject": "Warm cream, charcoal, deep red accent",
+    "source": "Pinterest",
+    "query": "crimson red black fashion editorial palette",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-color-02.jpg",
+    "subject": "Desaturated beige, slate, muted crimson",
+    "source": "Pinterest",
+    "query": "The Row editorial muted luxury neutral",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-color-03.jpg",
+    "subject": "Warm charcoal, amber highlight",
+    "source": "Pinterest",
+    "query": "Peter Lindbergh Vogue fashion editorial 1990s",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-color-04.jpg",
+    "subject": "Cool concrete, warm skin tone, black clothing",
+    "source": "Fashion",
+    "query": "Jil Sander campaign minimalist fashion photography",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-color-05.jpg",
+    "subject": "Pure black, pure white, single red element",
+    "source": "Fashion",
+    "query": "Mert and Marcus fashion editorial dark luxury",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-color-06.jpg",
+    "subject": "Warm gray, cream, no pure white",
+    "source": "Fashion",
+    "query": "The Row campaign muted luxury visual language",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  }
+]

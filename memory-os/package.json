@@ -1,0 +1,22 @@
+{
+  "name": "memory-os",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified layered memory operating system for Claude workflows and any project.",
+  "bin": {
+    "memory-os": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "demo": "node ./src/cli.js status",
+    "harness": "node ./harness/run.js",
+    "test": "node --test ./tests",
+    "lint": "node --check ./src/cli.js && node --check ./harness/run.js",
+    "graph": "node ./src/cli.js graph",
+    "uninstall": "node ./src/cli.js uninstall"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

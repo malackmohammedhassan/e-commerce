@@ -1,0 +1,278 @@
+import { Product, Category, Collection } from '@/types'
+
+export const products: Product[] = [
+  {
+    id: 'prod_1',
+    name: 'Phantom Leather Oxford',
+    slug: 'phantom-leather-oxford',
+    description: 'Italian leather. Blake construction. Sharp enough for the boardroom, clean enough for dinner. Built to move from day to night without missing a step.',
+    price: 489,
+    compareAtPrice: 599,
+    images: ['/products/oxford-shoe.png', '/products/derby-shoe.png'],
+    category: 'Formal Shoes',
+    tags: ['leather', 'oxford', 'formal', 'premium'],
+    featured: true,
+    status: 'active',
+    inventory: 12,
+  },
+  {
+    id: 'prod_2',
+    name: 'Apex Runner Pro',
+    slug: 'apex-runner-pro',
+    description: 'Foam midsole. Breathable knit. Leather accents that catch the light. Built for movement through the city. All day. Every day.',
+    price: 329,
+    compareAtPrice: null,
+    images: ['/products/sneaker-white.png', '/products/slip-on-sneaker.png'],
+    category: 'Sneakers',
+    tags: ['sneakers', 'running', 'sport', 'comfort'],
+    featured: true,
+    status: 'active',
+    inventory: 25,
+  },
+  {
+    id: 'prod_3',
+    name: 'Noir Derby Shoe',
+    slug: 'noir-derby-shoe',
+    description: 'Full-grain calfskin. Goodyear welted. The kind of shoe that tells a story. Resoleable. Timeless. For those who know.',
+    price: 445,
+    compareAtPrice: null,
+    images: ['/products/derby-shoe.png', '/products/oxford-shoe.png'],
+    category: 'Formal Shoes',
+    tags: ['leather', 'derby', 'formal', 'classic'],
+    featured: true,
+    status: 'active',
+    inventory: 8,
+  },
+  {
+    id: 'prod_4',
+    name: 'Urban Flex High Top',
+    slug: 'urban-flex-high-top',
+    description: 'Premium leather. Contrast stitching. Chunky sole that makes a statement. Where street meets sophistication.',
+    price: 379,
+    compareAtPrice: 449,
+    images: ['/products/high-top-sneaker.png', '/products/sneaker-white.png'],
+    category: 'Sneakers',
+    tags: ['high-top', 'streetwear', 'urban', 'leather'],
+    featured: false,
+    status: 'active',
+    inventory: 18,
+  },
+  {
+    id: 'prod_5',
+    name: 'Nomad Chelsea Boot',
+    slug: 'nomad-chelsea-boot',
+    description: 'Premium suede. Elastic side panels. Cushioned insole. The boot that works with everything. From jeans to tailored.',
+    price: 359,
+    compareAtPrice: null,
+    images: ['/products/chelsea-boot.png', '/products/hiker-boot.png'],
+    category: 'Boots',
+    tags: ['boots', 'chelsea', 'suede', 'casual'],
+    featured: true,
+    status: 'active',
+    inventory: 15,
+  },
+  {
+    id: 'prod_6',
+    name: 'Signature Tote Bag',
+    slug: 'signature-tote-bag',
+    description: 'Vegetable-tanned leather. Magnetic closure. Laptop sleeve inside. Carries your day, looks good doing it.',
+    price: 495,
+    compareAtPrice: null,
+    images: ['/products/leather-tote.png', '/products/canvas-satchel.png'],
+    category: 'Bags',
+    tags: ['leather', 'tote', 'professional', 'bag'],
+    featured: true,
+    status: 'active',
+    inventory: 10,
+  },
+  {
+    id: 'prod_7',
+    name: 'Velocity Slip-On',
+    slug: 'velocity-slip-on',
+    description: 'Stretch knit upper. Memory foam insole. No laces, no problems. Get out the door faster.',
+    price: 249,
+    compareAtPrice: 299,
+    images: ['/products/slip-on-sneaker.png', '/products/sneaker-white.png'],
+    category: 'Sneakers',
+    tags: ['slip-on', 'comfort', 'casual', 'knit'],
+    featured: false,
+    status: 'active',
+    inventory: 30,
+  },
+  {
+    id: 'prod_8',
+    name: 'Monarch Loafer',
+    slug: 'monarch-loafer',
+    description: 'Hand-stitched. Subtle bit accent. Refined loafer with modern appeal. From business to evening. No change needed.',
+    price: 425,
+    compareAtPrice: null,
+    images: ['/products/loafer-shoe.png', '/products/oxford-shoe.png'],
+    category: 'Formal Shoes',
+    tags: ['loafer', 'leather', 'formal', 'business'],
+    featured: true,
+    status: 'active',
+    inventory: 14,
+  },
+  {
+    id: 'prod_9',
+    name: 'Weekend Satchel',
+    slug: 'weekend-satchel',
+    description: 'Durable canvas. Leather trim. Multiple compartments. Trolley sleeve for travel. Ready for the getaway.',
+    price: 285,
+    compareAtPrice: null,
+    images: ['/products/canvas-satchel.png', '/products/leather-tote.png'],
+    category: 'Bags',
+    tags: ['canvas', 'satchel', 'travel', 'weekend'],
+    featured: false,
+    status: 'active',
+    inventory: 20,
+  },
+  {
+    id: 'prod_10',
+    name: 'Expedition Hiker',
+    slug: 'expedition-hiker',
+    description: 'Waterproof leather. Rugged outsole. Built for the elements. Whatever the trail throws at you.',
+    price: 399,
+    compareAtPrice: 479,
+    images: ['/products/hiker-boot.png', '/products/chelsea-boot.png'],
+    category: 'Boots',
+    tags: ['hiker', 'waterproof', 'outdoor', 'rugged'],
+    featured: false,
+    status: 'active',
+    inventory: 9,
+  },
+  {
+    id: 'prod_11',
+    name: 'Luxe Card Holder',
+    slug: 'luxe-card-holder',
+    description: 'Six card slots. Central pocket. Full-grain leather. Slim. Minimal. Essential.',
+    price: 95,
+    compareAtPrice: null,
+    images: ['/products/card-holder.png', '/products/aviator-sunglasses.png'],
+    category: 'Accessories',
+    tags: ['leather', 'accessories', 'card holder', 'minimal'],
+    featured: false,
+    status: 'active',
+    inventory: 40,
+  },
+  {
+    id: 'prod_12',
+    name: 'Aviator Sunglasses',
+    slug: 'aviator-sunglasses',
+    description: 'Titanium frame. Polarized lenses. UV400 protection. Classic aviator silhouette. Lightweight. Built to last.',
+    price: 225,
+    compareAtPrice: null,
+    images: ['/products/aviator-sunglasses.png', '/products/card-holder.png'],
+    category: 'Accessories',
+    tags: ['sunglasses', 'titanium', 'polarized', 'aviator'],
+    featured: true,
+    status: 'active',
+    inventory: 22,
+  },
+]
+
+export const categories: Category[] = [
+  {
+    id: 'cat_1',
+    name: 'Formal Shoes',
+    slug: 'formal-shoes',
+    description: 'From boardroom to dinner. Sharp silhouettes for every occasion.',
+    image: '/categories/formal-shoes.png',
+    featured: true,
+    order: 1,
+  },
+  {
+    id: 'cat_2',
+    name: 'Sneakers',
+    slug: 'sneakers',
+    description: 'Built for movement. Designed for impact.',
+    image: '/categories/sneakers.png',
+    featured: true,
+    order: 2,
+  },
+  {
+    id: 'cat_3',
+    name: 'Boots',
+    slug: 'boots',
+    description: 'Everyday boots for everyday moves.',
+    image: '/categories/boots.png',
+    featured: true,
+    order: 3,
+  },
+  {
+    id: 'cat_4',
+    name: 'Bags',
+    slug: 'bags',
+    description: 'Carry your day. Look good doing it.',
+    image: '/categories/bags.png',
+    featured: false,
+    order: 4,
+  },
+  {
+    id: 'cat_5',
+    name: 'Accessories',
+    slug: 'accessories',
+    description: 'The finishing touches.',
+    image: '/categories/accessories.png',
+    featured: false,
+    order: 5,
+  },
+]
+
+export const collections: Collection[] = [
+  {
+    id: 'coll_1',
+    name: 'New Arrivals',
+    slug: 'new-arrivals',
+    description: 'Fresh drops. Limited quantities.',
+    image: '/collections/new-arrivals.png',
+    featured: true,
+  },
+  {
+    id: 'coll_2',
+    name: 'Bestsellers',
+    slug: 'bestsellers',
+    description: 'The most wanted. Year after year.',
+    image: '/collections/bestsellers.png',
+    featured: true,
+  },
+  {
+    id: 'coll_3',
+    name: 'Limited Edition',
+    slug: 'limited-edition',
+    description: 'Once its gone, its gone.',
+    image: '/collections/limited-edition.png',
+    featured: true,
+  },
+  {
+    id: 'coll_4',
+    name: 'Essentials',
+    slug: 'essentials',
+    description: 'The foundation of your wardrobe.',
+    image: '/collections/essentials.png',
+    featured: false,
+  },
+]
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug)
+}
+
+export function getProductsByCategory(category: string): Product[] {
+  return products.filter((p) => p.category === category)
+}
+
+export function getFeaturedProducts(): Product[] {
+  return products.filter((p) => p.featured)
+}
+
+export function searchProducts(query: string): Product[] {
+  const lowerQuery = query.toLowerCase()
+  return products.filter(
+    (p) =>
+      p.name.toLowerCase().includes(lowerQuery) ||
+      p.description.toLowerCase().includes(lowerQuery) ||
+      p.category.toLowerCase().includes(lowerQuery) ||
+      p.tags.some((t) => t.toLowerCase().includes(lowerQuery))
+  )
+}

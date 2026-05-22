@@ -1,0 +1,14 @@
+{
+  "name": "revup-image-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference image sourcing agent for REVUP mood boards",
+  "scripts": {
+    "start": "node search-and-download.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "p-limit": "^6.2.0"
+  }
+}

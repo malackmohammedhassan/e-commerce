@@ -1,0 +1,64 @@
+[
+  {
+    "filename": "ref-arch-01.jpg",
+    "subject": "Wide brutalist concrete facade, repetitive columns",
+    "source": "Unsplash",
+    "query": "brutalist architecture concrete building geometric",
+    "boardDir": "02-architecture-environment",
+    "localPath": "E:\\PROJECTS\\e-commerce\\ecom_1\\public\\_reference\\02-architecture-environment\\ref-arch-01.jpg",
+    "provider": "unsplash",
+    "providerId": "9DRX_cW48RQ",
+    "sourceUrl": "https://unsplash.com/photos/grayscale-photography-of-concrete-blocks-9DRX_cW48RQ",
+    "author": "uve sanchez",
+    "width": 2976,
+    "height": 3968,
+    "status": "downloaded"
+  },
+  {
+    "filename": "ref-arch-02.jpg",
+    "subject": "Geometric staircase with strong shadow pattern",
+    "source": "Architecture",
+    "query": "brutalist staircase geometric shadow pattern",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-arch-03.jpg",
+    "subject": "Concrete tunnel/corridor with light at end",
+    "source": "Architecture",
+    "query": "concrete geometric facade minimal architecture",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-arch-04.jpg",
+    "subject": "Large concrete window opening with warm interior",
+    "source": "Architecture",
+    "query": "brutalist interior warm light shadow",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-arch-05.jpg",
+    "subject": "Modern building with horizontal line repetition",
+    "source": "Architecture",
+    "query": "architectural detail horizontal line repetition",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-arch-06.jpg",
+    "subject": "Wide concrete plaza, empty, geometric",
+    "source": "Unsplash",
+    "query": "modern concrete staircase spiral brutalist",
+    "boardDir": "02-architecture-environment",
+    "localPath": "E:\\PROJECTS\\e-commerce\\ecom_1\\public\\_reference\\02-architecture-environment\\ref-arch-06.jpg",
+    "provider": "unsplash",
+    "providerId": "-JYD8-AZ5pw",
+    "sourceUrl": "https://unsplash.com/photos/white-spiral-staircase-in-close-up-photography--JYD8-AZ5pw",
+    "author": "Loegunn Lai",
+    "width": 3376,
+    "height": 6000,
+    "status": "downloaded"
+  }
+]

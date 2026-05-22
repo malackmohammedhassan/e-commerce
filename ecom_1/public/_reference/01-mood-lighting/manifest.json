@@ -1,0 +1,64 @@
+[
+  {
+    "filename": "ref-light-01.jpg",
+    "subject": "Diagonal golden hour light on concrete wall",
+    "source": "Pinterest",
+    "query": "brutalist fashion editorial warm light",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-light-02.jpg",
+    "subject": "Single hard light source portrait, deep shadow",
+    "source": "Pinterest",
+    "query": "Peter Lindbergh dramatic side lighting",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-light-03.jpg",
+    "subject": "Warm highlight / cool shadow split-tone",
+    "source": "Pinterest",
+    "query": "muted luxury warm shadows fashion",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-light-04.jpg",
+    "subject": "Harsh shadow from window grating on floor",
+    "source": "Unsplash",
+    "query": "architectural interior dramatic window light",
+    "boardDir": "01-mood-lighting",
+    "localPath": "E:\\PROJECTS\\e-commerce\\ecom_1\\public\\_reference\\01-mood-lighting\\ref-light-04.jpg",
+    "provider": "unsplash",
+    "providerId": "RnmIxsbKdCo",
+    "sourceUrl": "https://unsplash.com/photos/a-dimly-lit-window-in-a-dark-arched-hallway-RnmIxsbKdCo",
+    "author": "jiang chen",
+    "width": 3425,
+    "height": 5138,
+    "status": "downloaded"
+  },
+  {
+    "filename": "ref-light-05.jpg",
+    "subject": "Golden hour sidelight on urban street",
+    "source": "Unsplash",
+    "query": "golden hour urban alley way shadow",
+    "boardDir": "01-mood-lighting",
+    "localPath": "E:\\PROJECTS\\e-commerce\\ecom_1\\public\\_reference\\01-mood-lighting\\ref-light-05.jpg",
+    "provider": "unsplash",
+    "providerId": "wH-8F86EQDc",
+    "sourceUrl": "https://unsplash.com/photos/a-narrow-alley-way-with-no-people-on-it-wH-8F86EQDc",
+    "author": "Daniel Gregoire",
+    "width": 5304,
+    "height": 7952,
+    "status": "downloaded"
+  },
+  {
+    "filename": "ref-light-06.jpg",
+    "subject": "Low key studio light, single source",
+    "source": "Pinterest",
+    "query": "Helmut Newton high contrast shadows",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  }
+]

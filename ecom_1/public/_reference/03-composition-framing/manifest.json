@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "ref-comp-01.jpg",
+    "subject": "Full body fashion, negative space right side",
+    "source": "Pinterest",
+    "query": "minimalist fashion campaign negative space composition",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-comp-02.jpg",
+    "subject": "Model walking away, 3/4 back, urban context",
+    "source": "Pinterest",
+    "query": "Acne Studios campaign brutalist concrete",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-comp-03.jpg",
+    "subject": "Model positioned in lower third, architecture dominating",
+    "source": "Fashion",
+    "query": "Raf Simons architectural fashion campaign",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-comp-04.jpg",
+    "subject": "Extreme wide shot, tiny human figure, massive architecture",
+    "source": "Architecture",
+    "query": "urban concrete landscape wide angle monochrome",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-comp-05.jpg",
+    "subject": "4:5 editorial portrait, tight waist-up crop",
+    "source": "Fashion",
+    "query": "Irving Penn fashion portrait minimal composition",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  },
+  {
+    "filename": "ref-comp-06.jpg",
+    "subject": "Symmetrical architectural framing around subject",
+    "source": "Architecture",
+    "query": "Le Corbusier brutalist building photography geometric",
+    "status": "skipped",
+    "reason": "No API source configured for this row or no results returned"
+  }
+]

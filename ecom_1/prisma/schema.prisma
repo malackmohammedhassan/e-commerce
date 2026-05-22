@@ -1,0 +1,68 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Product {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String?
+  price       Float
+  compareAtPrice Float?
+  images      String   // JSON array of image URLs
+  category    String
+  tags        String   // JSON array of tags
+  featured    Boolean  @default(false)
+  status      String   @default("active") // active, draft, archived
+  inventory   Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  cartItems   CartItem[]
+}
+
+model Category {
+  id       String   @id @default(cuid())
+  name     String
+  slug     String   @unique
+  description String?
+  image    String?
+  featured  Boolean  @default(false)
+  order    Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CartItem {
+  id        String   @id @default(cuid())
+  sessionId String
+  productId String
+  quantity  Int      @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, productId])
+}
+
+model Order {
+  id            String   @id @default(cuid())
+  sessionId     String
+  email         String
+  firstName     String
+  lastName      String
+  address       String
+  city          String
+  postalCode    String
+  country       String
+  status        String   @default("pending") // pending, processing, shipped, delivered, cancelled
+  total         Float
+  items         String   // JSON array of cart items
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}

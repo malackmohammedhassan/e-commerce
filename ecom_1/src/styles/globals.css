@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  /* WHITE THEME COLORS */
+  --color-background: #FFFFFF;
+  --color-primary: #D73323;
+  --color-text: #111111;
+  --color-text-secondary: #666666;
+  --color-border: #EAEAEA;
+
+  /* Typography */
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --container-padding: 1.5rem;
+  --section-spacing: 6rem;
+
+  /* Animation */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-padding: 3rem;
+    --section-spacing: 8rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --container-padding: 4rem;
+    --section-spacing: 10rem;
+  }
+}
+
+@theme {
+  --color-background: var(--color-background);
+  --color-primary: var(--color-primary);
+  --color-text: var(--color-text);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border: var(--color-border);
+  --font-family-heading: var(--font-heading);
+  --font-family-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
